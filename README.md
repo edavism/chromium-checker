@@ -9,22 +9,15 @@ Stable Release(s):
 {
   "releases": [
     {
-      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.107/releases/1796244085",
+      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.108/releases/1796325575",
       "serving": {
-        "startTime": "2026-12-02T20:41:25.576615Z"
+        "startTime": "2026-12-03T19:19:35.015574Z"
       },
-      "fraction": 0.2475,
-      "version": "158.0.8127.107",
+      "fraction": 0.99,
+      "version": "158.0.8127.108",
       "fractionGroup": "156",
       "pinnable": false,
-      "rolloutData": [
-        {
-          "rolloutName": "158.0.8127.107 Rollout",
-          "tag": [
-            "rollout"
-          ]
-        }
-      ]
+      "rolloutData": []
     },
     {
       "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.109/releases/1796244085",
@@ -38,35 +31,6 @@ Stable Release(s):
       "rolloutData": [
         {
           "rolloutName": "159.0.8154.58 Rollout",
-          "tag": [
-            "control"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.89/releases/1796244085",
-      "serving": {
-        "startTime": "2026-12-02T20:41:25.576615Z"
-      },
-      "fraction": 0.495,
-      "version": "158.0.8127.89",
-      "fractionGroup": "156",
-      "pinnable": false,
-      "rolloutData": []
-    },
-    {
-      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.91/releases/1796244085",
-      "serving": {
-        "startTime": "2026-12-02T20:41:25.576615Z"
-      },
-      "fraction": 0.2475,
-      "version": "158.0.8127.91",
-      "fractionGroup": "156",
-      "pinnable": false,
-      "rolloutData": [
-        {
-          "rolloutName": "158.0.8127.107 Rollout",
           "tag": [
             "control"
           ]
@@ -102,7 +66,7 @@ Stable Release(s):
       "pinnable": false,
       "rolloutData": [
         {
-          "rolloutName": "159.0.8154.33 Rollout",
+          "rolloutName": "159.0.8154.13 Rollout",
           "tag": [
             "rollout"
           ]
@@ -120,7 +84,7 @@ Stable Release(s):
       "pinnable": false,
       "rolloutData": [
         {
-          "rolloutName": "159.0.8154.13 Rollout",
+          "rolloutName": "159.0.8154.33 Rollout",
           "tag": [
             "rollout"
           ]
@@ -179,5 +143,5 @@ Stable Release(s):
 }
 ```
 
-###### Last Update: `2026-12-03T18:00:06Z`
+###### Last Update: `2026-12-03T20:00:06Z`
         
