@@ -9,22 +9,22 @@ Stable Release(s):
 {
   "releases": [
     {
-      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.108/releases/1796325575",
+      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.108/releases/1796759232",
       "serving": {
-        "startTime": "2026-12-03T19:19:35.015574Z"
+        "startTime": "2026-12-08T19:47:12.537947Z"
       },
-      "fraction": 0.99,
+      "fraction": 0.8,
       "version": "158.0.8127.108",
       "fractionGroup": "156",
       "pinnable": false,
       "rolloutData": []
     },
     {
-      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.109/releases/1796244085",
+      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.109/releases/1796759232",
       "serving": {
-        "startTime": "2026-12-02T20:41:25.576615Z"
+        "startTime": "2026-12-08T19:47:12.537947Z"
       },
-      "fraction": 0.005,
+      "fraction": 0.1,
       "version": "158.0.8127.109",
       "fractionGroup": "156",
       "pinnable": false,
@@ -38,11 +38,11 @@ Stable Release(s):
       ]
     },
     {
-      "name": "chrome/platforms/win64/channels/stable/versions/159.0.8154.58/releases/1796244085",
+      "name": "chrome/platforms/win64/channels/stable/versions/159.0.8154.58/releases/1796759232",
       "serving": {
-        "startTime": "2026-12-02T20:41:25.576615Z"
+        "startTime": "2026-12-08T19:47:12.537947Z"
       },
-      "fraction": 0.005,
+      "fraction": 0.1,
       "version": "159.0.8154.58",
       "fractionGroup": "156",
       "pinnable": false,
@@ -54,6 +54,17 @@ Stable Release(s):
           ]
         }
       ]
+    },
+    {
+      "name": "chrome/platforms/win64/channels/stable/versions/159.0.8154.59/releases/1796759232",
+      "serving": {
+        "startTime": "2026-12-08T19:47:12.537947Z"
+      },
+      "fraction": 1,
+      "version": "159.0.8154.59",
+      "fractionGroup": "155",
+      "pinnable": true,
+      "rolloutData": []
     },
     {
       "name": "chrome/platforms/win64/channels/stable/versions/159.0.8154.59/releases/1796244085",
@@ -110,17 +121,6 @@ Stable Release(s):
       ]
     },
     {
-      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.108/releases/1796154171",
-      "serving": {
-        "startTime": "2026-12-01T19:42:51.988380Z"
-      },
-      "fraction": 1,
-      "version": "158.0.8127.108",
-      "fractionGroup": "155",
-      "pinnable": true,
-      "rolloutData": []
-    },
-    {
       "name": "chrome/platforms/win64/channels/stable/versions/157.0.8103.81/releases/1795544672",
       "serving": {
         "startTime": "2026-11-24T18:24:32.276739Z"
@@ -143,5 +143,5 @@ Stable Release(s):
 }
 ```
 
-###### Last Update: `2026-12-08T18:00:10Z`
+###### Last Update: `2026-12-08T20:00:06Z`
         
