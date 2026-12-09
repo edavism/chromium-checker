@@ -1,30 +1,30 @@
 # Chromium version
 
-Current Version: `159.0.8154.59`
+Current Version: `160.0.8195.19`
 
-Version Update: `2026-12-02T20:41:25Z`
+Version Update: `2026-12-09T19:56:17Z`
 
 Stable Release(s):
 ```
 {
   "releases": [
     {
-      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.108/releases/1796759232",
+      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.108/releases/1796846177",
       "serving": {
-        "startTime": "2026-12-08T19:47:12.537947Z"
+        "startTime": "2026-12-09T19:56:17.242605Z"
       },
-      "fraction": 0.8,
+      "fraction": 0.792,
       "version": "158.0.8127.108",
       "fractionGroup": "156",
       "pinnable": false,
       "rolloutData": []
     },
     {
-      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.109/releases/1796759232",
+      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.109/releases/1796846177",
       "serving": {
-        "startTime": "2026-12-08T19:47:12.537947Z"
+        "startTime": "2026-12-09T19:56:17.242605Z"
       },
-      "fraction": 0.1,
+      "fraction": 0.099,
       "version": "158.0.8127.109",
       "fractionGroup": "156",
       "pinnable": false,
@@ -38,17 +38,53 @@ Stable Release(s):
       ]
     },
     {
-      "name": "chrome/platforms/win64/channels/stable/versions/159.0.8154.58/releases/1796759232",
+      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.110/releases/1796846177",
       "serving": {
-        "startTime": "2026-12-08T19:47:12.537947Z"
+        "startTime": "2026-12-09T19:56:17.242605Z"
       },
-      "fraction": 0.1,
+      "fraction": 0.005,
+      "version": "158.0.8127.110",
+      "fractionGroup": "156",
+      "pinnable": false,
+      "rolloutData": [
+        {
+          "rolloutName": "160.0.8195.19 Rollout",
+          "tag": [
+            "control"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "chrome/platforms/win64/channels/stable/versions/159.0.8154.58/releases/1796846177",
+      "serving": {
+        "startTime": "2026-12-09T19:56:17.242605Z"
+      },
+      "fraction": 0.099,
       "version": "159.0.8154.58",
       "fractionGroup": "156",
       "pinnable": false,
       "rolloutData": [
         {
           "rolloutName": "159.0.8154.58 Rollout",
+          "tag": [
+            "rollout"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "chrome/platforms/win64/channels/stable/versions/160.0.8195.19/releases/1796846177",
+      "serving": {
+        "startTime": "2026-12-09T19:56:17.242605Z"
+      },
+      "fraction": 0.005,
+      "version": "160.0.8195.19",
+      "fractionGroup": "156",
+      "pinnable": false,
+      "rolloutData": [
+        {
+          "rolloutName": "160.0.8195.19 Rollout",
           "tag": [
             "rollout"
           ]
@@ -143,5 +179,5 @@ Stable Release(s):
 }
 ```
 
-###### Last Update: `2026-12-09T20:00:06Z`
+###### Last Update: `2026-12-09T22:00:09Z`
         
