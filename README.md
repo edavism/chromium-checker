@@ -9,22 +9,22 @@ Stable Release(s):
 {
   "releases": [
     {
-      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.108/releases/1796846177",
+      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.108/releases/1796932901",
       "serving": {
-        "startTime": "2026-12-09T19:56:17.242605Z"
+        "startTime": "2026-12-10T20:01:41.869223Z"
       },
-      "fraction": 0.792,
+      "fraction": 0.495,
       "version": "158.0.8127.108",
       "fractionGroup": "156",
       "pinnable": false,
       "rolloutData": []
     },
     {
-      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.109/releases/1796846177",
+      "name": "chrome/platforms/win64/channels/stable/versions/158.0.8127.109/releases/1796932901",
       "serving": {
-        "startTime": "2026-12-09T19:56:17.242605Z"
+        "startTime": "2026-12-10T20:01:41.869223Z"
       },
-      "fraction": 0.099,
+      "fraction": 0.2475,
       "version": "158.0.8127.109",
       "fractionGroup": "156",
       "pinnable": false,
@@ -33,6 +33,24 @@ Stable Release(s):
           "rolloutName": "159.0.8154.58 Rollout",
           "tag": [
             "control"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "chrome/platforms/win64/channels/stable/versions/159.0.8154.58/releases/1796932901",
+      "serving": {
+        "startTime": "2026-12-10T20:01:41.869223Z"
+      },
+      "fraction": 0.2475,
+      "version": "159.0.8154.58",
+      "fractionGroup": "156",
+      "pinnable": false,
+      "rolloutData": [
+        {
+          "rolloutName": "159.0.8154.58 Rollout",
+          "tag": [
+            "rollout"
           ]
         }
       ]
@@ -51,24 +69,6 @@ Stable Release(s):
           "rolloutName": "160.0.8195.19 Rollout",
           "tag": [
             "control"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "chrome/platforms/win64/channels/stable/versions/159.0.8154.58/releases/1796846177",
-      "serving": {
-        "startTime": "2026-12-09T19:56:17.242605Z"
-      },
-      "fraction": 0.099,
-      "version": "159.0.8154.58",
-      "fractionGroup": "156",
-      "pinnable": false,
-      "rolloutData": [
-        {
-          "rolloutName": "159.0.8154.58 Rollout",
-          "tag": [
-            "rollout"
           ]
         }
       ]
@@ -179,5 +179,5 @@ Stable Release(s):
 }
 ```
 
-###### Last Update: `2026-12-10T20:00:06Z`
+###### Last Update: `2026-12-10T22:00:06Z`
         
