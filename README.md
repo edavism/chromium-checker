@@ -113,7 +113,7 @@ Stable Release(s):
       "pinnable": false,
       "rolloutData": [
         {
-          "rolloutName": "159.0.8154.13 Rollout",
+          "rolloutName": "159.0.8154.33 Rollout",
           "tag": [
             "rollout"
           ]
@@ -131,7 +131,7 @@ Stable Release(s):
       "pinnable": false,
       "rolloutData": [
         {
-          "rolloutName": "159.0.8154.33 Rollout",
+          "rolloutName": "159.0.8154.13 Rollout",
           "tag": [
             "rollout"
           ]
@@ -179,5 +179,5 @@ Stable Release(s):
 }
 ```
 
-###### Last Update: `2026-12-11T18:00:06Z`
+###### Last Update: `2026-12-11T20:00:06Z`
         
